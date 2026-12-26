@@ -10,6 +10,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.39.482] - 2026-12-26
+
+### Changed
+
+- Documentation: Prioritise useful feedback and verified delivery (#43737)
+
+### Fixed
+
+- fix issue-sync dropping fenced content and verification steps (#43738)
+
 ## [3.39.481] - 2026-12-26
 
 ### Fixed
